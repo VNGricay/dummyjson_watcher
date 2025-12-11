@@ -1,0 +1,21 @@
+{application, dummyjson_watcher,
+ [{description, "An OTP application"},
+  {vsn, "0.1.0"},
+  {registered, []},
+  {mod, {dummyjson_watcher_app, []}},
+  {applications,
+   [kernel,
+    stdlib,
+    mnesia,
+    inets,
+    crypto,
+    ssl,
+    cowboy,
+    jsone
+   ]},
+  {env,[]},
+  {modules, []},
+
+  {licenses, ["Apache 2.0"]},
+  {links, []}
+ ]}.

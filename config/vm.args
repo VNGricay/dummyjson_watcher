@@ -1,0 +1,8 @@
+-sname dummyjson_watcher
+
+-setcookie dummyjson_watcher_cookie
+
+-mode interactive
+
++K true
++A30
